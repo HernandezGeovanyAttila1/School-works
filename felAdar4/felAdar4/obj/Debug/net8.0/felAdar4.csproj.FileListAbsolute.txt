@@ -1,0 +1,14 @@
+C:\Users\MSI\source\repos\felAdar4\felAdar4\bin\Debug\net8.0\felAdar4.exe
+C:\Users\MSI\source\repos\felAdar4\felAdar4\bin\Debug\net8.0\felAdar4.deps.json
+C:\Users\MSI\source\repos\felAdar4\felAdar4\bin\Debug\net8.0\felAdar4.runtimeconfig.json
+C:\Users\MSI\source\repos\felAdar4\felAdar4\bin\Debug\net8.0\felAdar4.dll
+C:\Users\MSI\source\repos\felAdar4\felAdar4\bin\Debug\net8.0\felAdar4.pdb
+C:\Users\MSI\source\repos\felAdar4\felAdar4\obj\Debug\net8.0\felAdar4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MSI\source\repos\felAdar4\felAdar4\obj\Debug\net8.0\felAdar4.AssemblyInfoInputs.cache
+C:\Users\MSI\source\repos\felAdar4\felAdar4\obj\Debug\net8.0\felAdar4.AssemblyInfo.cs
+C:\Users\MSI\source\repos\felAdar4\felAdar4\obj\Debug\net8.0\felAdar4.csproj.CoreCompileInputs.cache
+C:\Users\MSI\source\repos\felAdar4\felAdar4\obj\Debug\net8.0\felAdar4.dll
+C:\Users\MSI\source\repos\felAdar4\felAdar4\obj\Debug\net8.0\refint\felAdar4.dll
+C:\Users\MSI\source\repos\felAdar4\felAdar4\obj\Debug\net8.0\felAdar4.pdb
+C:\Users\MSI\source\repos\felAdar4\felAdar4\obj\Debug\net8.0\felAdar4.genruntimeconfig.cache
+C:\Users\MSI\source\repos\felAdar4\felAdar4\obj\Debug\net8.0\ref\felAdar4.dll

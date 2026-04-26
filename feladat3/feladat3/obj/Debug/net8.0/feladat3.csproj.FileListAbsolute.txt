@@ -1,0 +1,14 @@
+C:\Users\MSI\source\repos\feladat3\feladat3\bin\Debug\net8.0\feladat3.exe
+C:\Users\MSI\source\repos\feladat3\feladat3\bin\Debug\net8.0\feladat3.deps.json
+C:\Users\MSI\source\repos\feladat3\feladat3\bin\Debug\net8.0\feladat3.runtimeconfig.json
+C:\Users\MSI\source\repos\feladat3\feladat3\bin\Debug\net8.0\feladat3.dll
+C:\Users\MSI\source\repos\feladat3\feladat3\bin\Debug\net8.0\feladat3.pdb
+C:\Users\MSI\source\repos\feladat3\feladat3\obj\Debug\net8.0\feladat3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MSI\source\repos\feladat3\feladat3\obj\Debug\net8.0\feladat3.AssemblyInfoInputs.cache
+C:\Users\MSI\source\repos\feladat3\feladat3\obj\Debug\net8.0\feladat3.AssemblyInfo.cs
+C:\Users\MSI\source\repos\feladat3\feladat3\obj\Debug\net8.0\feladat3.csproj.CoreCompileInputs.cache
+C:\Users\MSI\source\repos\feladat3\feladat3\obj\Debug\net8.0\feladat3.dll
+C:\Users\MSI\source\repos\feladat3\feladat3\obj\Debug\net8.0\refint\feladat3.dll
+C:\Users\MSI\source\repos\feladat3\feladat3\obj\Debug\net8.0\feladat3.pdb
+C:\Users\MSI\source\repos\feladat3\feladat3\obj\Debug\net8.0\feladat3.genruntimeconfig.cache
+C:\Users\MSI\source\repos\feladat3\feladat3\obj\Debug\net8.0\ref\feladat3.dll
