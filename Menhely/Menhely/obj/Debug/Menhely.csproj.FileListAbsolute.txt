@@ -1,0 +1,11 @@
+C:\Users\MSI\source\repos\Menhely\Menhely\bin\Debug\Menhely.exe.config
+C:\Users\MSI\source\repos\Menhely\Menhely\bin\Debug\Menhely.exe
+C:\Users\MSI\source\repos\Menhely\Menhely\bin\Debug\Menhely.pdb
+C:\Users\MSI\source\repos\Menhely\Menhely\obj\Debug\Menhely.csproj.AssemblyReference.cache
+C:\Users\MSI\source\repos\Menhely\Menhely\obj\Debug\Menhely.Form1.resources
+C:\Users\MSI\source\repos\Menhely\Menhely\obj\Debug\Menhely.Properties.Resources.resources
+C:\Users\MSI\source\repos\Menhely\Menhely\obj\Debug\Menhely.csproj.GenerateResource.cache
+C:\Users\MSI\source\repos\Menhely\Menhely\obj\Debug\Menhely.csproj.CoreCompileInputs.cache
+C:\Users\MSI\source\repos\Menhely\Menhely\obj\Debug\Menhely.exe
+C:\Users\MSI\source\repos\Menhely\Menhely\obj\Debug\Menhely.pdb
+C:\Users\MSI\source\repos\Menhely\Menhely\obj\Debug\Menhely.exe.config

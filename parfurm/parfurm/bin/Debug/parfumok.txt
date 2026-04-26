@@ -1,0 +1,27 @@
+ID*Név*Űrtartalom (ml)*Erősség*Típus*Uniszex*Nem*Ár (€)*KépLink
+1*Dior Sauvage*100*Eau de Toilette*Fűszeres*false*férfi*226.99*https://cdn.fragrancenet.com/images/photos/600x600/283046.jpg
+2*Dior Sauvage Elixir*100*Eau de Parfum*Fűszeres*false*férfi*259.99*https://d2k6fvhyk5xgx.cloudfront.net/images/dior-sauvage-elixir.jpg
+3*Balade Sauvage*100**Fás*true*uniszex*4.99*https://d2k6fvhyk5xgx.cloudfront.net/images/balade-sauvage-dior-unisex.jpg
+4*Gaultier2*100**Fás*true*uniszex*49.00*https://d2k6fvhyk5xgx.cloudfront.net/images/gaultier2-jean-paul-gaultier-unisex.jpg
+5*Jean Paul Gaultier*100*Eau de Toilette*Fűszeres*false*férfi*140.99*https://d2k6fvhyk5xgx.cloudfront.net/images/jean-paul-gaultier.jpg
+6*Jo Malone Waterlily*100*Eau de Cologne*Virágos*false*nő*50.99*https://d2k6fvhyk5xgx.cloudfront.net/images/jo-malone-waterlily.jpg
+7*Jo Malone Yuja*100*Eau de Cologne*Citrusos*true*uniszex*98.99*https://d2k6fvhyk5xgx.cloudfront.net/images/jo-malone-yuja.jpg
+8*Givenchy*100*Eau de Toilette*Citrusos*false*férfi*63.99*https://d2k6fvhyk5xgx.cloudfront.net/images/givenchy.jpg
+9*So Givenchy*100**Virágos*false*nő*49.00*https://d2k6fvhyk5xgx.cloudfront.net/images/so-givenchy-givenchy-for-women.jpg
+10*Absolutely Givenchy*100**Virágos*false*nő*49.00*https://d2k6fvhyk5xgx.cloudfront.net/images/absolutely-givenchy-givenchy-for-women.jpg
+11*Givenchy Lights*100**Virágos*false*nő*49.00*https://d2k6fvhyk5xgx.cloudfront.net/images/givenchy-lights-givenchy-for-women.jpg
+12*Xerjoff Opera*100*Eau de Parfum*Fás*true*uniszex*178.79*https://d2k6fvhyk5xgx.cloudfront.net/images/xerjoff-opera.jpg
+13*Hugo Man*100*Eau de Toilette*Fás*false*férfi*55.00*https://d2k6fvhyk5xgx.cloudfront.net/images/hugo-man-hugo-boss-for-men.jpg
+14*Hugo Now*100**Vizes*false*férfi*49.00*https://d2k6fvhyk5xgx.cloudfront.net/images/hugo-now-hugo-boss-for-men.jpg
+15*Hugo Boss Alive*100*Eau de Parfum*Fás*false*férfi*76.99*https://d2k6fvhyk5xgx.cloudfront.net/images/hugo-boss-alive.jpg
+16*Only Givenchy*100**Zöld-virágos*false*nő*49.00*https://d2k6fvhyk5xgx.cloudfront.net/images/only-givenchy-givenchy-for-women.jpg
+17*Be Givenchy*100**Gyümölcsös*false*nő*49.00*https://d2k6fvhyk5xgx.cloudfront.net/images/be-givenchy-givenchy-for-women.jpg
+18*Lattafa Ramz Lattafa Silver*100*Eau de Parfum*Aromás-vaníliás*true*uniszex*26.99*https://d2k6fvhyk5xgx.cloudfront.net/images/lattafa-ramz-lattafa-silver.jpg
+19*Lattafa Ramz Lattafa Gold*100*Eau de Parfum*Gyümölcsös-virágos*true*uniszex*22.99*https://d2k6fvhyk5xgx.cloudfront.net/images/lattafa-ramz-lattafa-gold.jpg
+20*Lattafa Mayar*100*Eau de Parfum*Gyümölcsös-virágos*true*uniszex*36.99*https://d2k6fvhyk5xgx.cloudfront.net/images/lattafa-mayar.jpg
+21*Lattafa Asad*100*Eau de Parfum*Amberes-fűszeres*false*férfi*41.99*https://d2k6fvhyk5xgx.cloudfront.net/images/lattafa-asad.jpg
+22*Lattafa Haya*100*Eau de Parfum*Citrusos-fehér virágos*true*uniszex*43.99*https://d2k6fvhyk5xgx.cloudfront.net/images/lattafa-haya.jpg
+23*Lattafa Ajwad*100*Eau de Parfum*Rózsás-vaníliás*true*uniszex*35.99*https://d2k6fvhyk5xgx.cloudfront.net/images/lattafa-ajwad.jpg
+24*Bleu de Chanel Parfum for men*100*Eau de Parfum*Fás-aromás*false*férfi*81.99*https://d2k6fvhyk5xgx.cloudfront.net/images/bleu-de-chanel-parfum-chanel-for-men.jpg
+25*Chanel Chance*100*Eau de Toilette*Muszkás-patchoulis*false*nő*299.99*https://d2k6fvhyk5xgx.cloudfront.net/images/chanel-chance.jpg
+26*Bleu de Chanel Eau de Parfum for men*100*Eau de Parfum*Citrusos-amberes*false*férfi*81.99*https://d2k6fvhyk5xgx.cloudfront.net/images/bleu-de-chanel-eau-de-parfum-chanel-for-men.jpg

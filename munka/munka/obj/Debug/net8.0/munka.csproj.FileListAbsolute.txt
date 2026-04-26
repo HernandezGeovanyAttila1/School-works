@@ -1,0 +1,14 @@
+C:\Users\MSI\source\repos\munka\munka\bin\Debug\net8.0\munka.exe
+C:\Users\MSI\source\repos\munka\munka\bin\Debug\net8.0\munka.deps.json
+C:\Users\MSI\source\repos\munka\munka\bin\Debug\net8.0\munka.runtimeconfig.json
+C:\Users\MSI\source\repos\munka\munka\bin\Debug\net8.0\munka.dll
+C:\Users\MSI\source\repos\munka\munka\bin\Debug\net8.0\munka.pdb
+C:\Users\MSI\source\repos\munka\munka\obj\Debug\net8.0\munka.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MSI\source\repos\munka\munka\obj\Debug\net8.0\munka.AssemblyInfoInputs.cache
+C:\Users\MSI\source\repos\munka\munka\obj\Debug\net8.0\munka.AssemblyInfo.cs
+C:\Users\MSI\source\repos\munka\munka\obj\Debug\net8.0\munka.csproj.CoreCompileInputs.cache
+C:\Users\MSI\source\repos\munka\munka\obj\Debug\net8.0\munka.dll
+C:\Users\MSI\source\repos\munka\munka\obj\Debug\net8.0\refint\munka.dll
+C:\Users\MSI\source\repos\munka\munka\obj\Debug\net8.0\munka.pdb
+C:\Users\MSI\source\repos\munka\munka\obj\Debug\net8.0\munka.genruntimeconfig.cache
+C:\Users\MSI\source\repos\munka\munka\obj\Debug\net8.0\ref\munka.dll

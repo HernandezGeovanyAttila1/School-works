@@ -1,0 +1,11 @@
+C:\Users\MSI\source\repos\parfurm\parfurm\obj\Debug\parfurm.csproj.AssemblyReference.cache
+C:\Users\MSI\source\repos\parfurm\parfurm\obj\Debug\parfurm.Form1.resources
+C:\Users\MSI\source\repos\parfurm\parfurm\obj\Debug\parfurm.Properties.Resources.resources
+C:\Users\MSI\source\repos\parfurm\parfurm\obj\Debug\parfurm.csproj.GenerateResource.cache
+C:\Users\MSI\source\repos\parfurm\parfurm\obj\Debug\parfurm.csproj.CoreCompileInputs.cache
+C:\Users\MSI\source\repos\parfurm\parfurm\bin\Debug\parfurm.exe.config
+C:\Users\MSI\source\repos\parfurm\parfurm\bin\Debug\parfurm.exe
+C:\Users\MSI\source\repos\parfurm\parfurm\bin\Debug\parfurm.pdb
+C:\Users\MSI\source\repos\parfurm\parfurm\obj\Debug\parfurm.exe
+C:\Users\MSI\source\repos\parfurm\parfurm\obj\Debug\parfurm.pdb
+C:\Users\MSI\source\repos\parfurm\parfurm\obj\Debug\parfurm.exe.config
