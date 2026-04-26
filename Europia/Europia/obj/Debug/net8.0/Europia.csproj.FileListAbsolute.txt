@@ -1,0 +1,14 @@
+C:\Users\MSI\source\repos\Europia\Europia\bin\Debug\net8.0\Europia.exe
+C:\Users\MSI\source\repos\Europia\Europia\bin\Debug\net8.0\Europia.deps.json
+C:\Users\MSI\source\repos\Europia\Europia\bin\Debug\net8.0\Europia.runtimeconfig.json
+C:\Users\MSI\source\repos\Europia\Europia\bin\Debug\net8.0\Europia.dll
+C:\Users\MSI\source\repos\Europia\Europia\bin\Debug\net8.0\Europia.pdb
+C:\Users\MSI\source\repos\Europia\Europia\obj\Debug\net8.0\Europia.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MSI\source\repos\Europia\Europia\obj\Debug\net8.0\Europia.AssemblyInfoInputs.cache
+C:\Users\MSI\source\repos\Europia\Europia\obj\Debug\net8.0\Europia.AssemblyInfo.cs
+C:\Users\MSI\source\repos\Europia\Europia\obj\Debug\net8.0\Europia.csproj.CoreCompileInputs.cache
+C:\Users\MSI\source\repos\Europia\Europia\obj\Debug\net8.0\Europia.dll
+C:\Users\MSI\source\repos\Europia\Europia\obj\Debug\net8.0\refint\Europia.dll
+C:\Users\MSI\source\repos\Europia\Europia\obj\Debug\net8.0\Europia.pdb
+C:\Users\MSI\source\repos\Europia\Europia\obj\Debug\net8.0\Europia.genruntimeconfig.cache
+C:\Users\MSI\source\repos\Europia\Europia\obj\Debug\net8.0\ref\Europia.dll

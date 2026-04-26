@@ -1,0 +1,14 @@
+C:\Users\MSI\source\repos\elso\elso\bin\Debug\net8.0\elso.exe
+C:\Users\MSI\source\repos\elso\elso\bin\Debug\net8.0\elso.deps.json
+C:\Users\MSI\source\repos\elso\elso\bin\Debug\net8.0\elso.runtimeconfig.json
+C:\Users\MSI\source\repos\elso\elso\bin\Debug\net8.0\elso.dll
+C:\Users\MSI\source\repos\elso\elso\bin\Debug\net8.0\elso.pdb
+C:\Users\MSI\source\repos\elso\elso\obj\Debug\net8.0\elso.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MSI\source\repos\elso\elso\obj\Debug\net8.0\elso.AssemblyInfoInputs.cache
+C:\Users\MSI\source\repos\elso\elso\obj\Debug\net8.0\elso.AssemblyInfo.cs
+C:\Users\MSI\source\repos\elso\elso\obj\Debug\net8.0\elso.csproj.CoreCompileInputs.cache
+C:\Users\MSI\source\repos\elso\elso\obj\Debug\net8.0\elso.dll
+C:\Users\MSI\source\repos\elso\elso\obj\Debug\net8.0\refint\elso.dll
+C:\Users\MSI\source\repos\elso\elso\obj\Debug\net8.0\elso.pdb
+C:\Users\MSI\source\repos\elso\elso\obj\Debug\net8.0\elso.genruntimeconfig.cache
+C:\Users\MSI\source\repos\elso\elso\obj\Debug\net8.0\ref\elso.dll
