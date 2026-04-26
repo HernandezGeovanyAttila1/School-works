@@ -1,0 +1,12 @@
+C:\Users\MSI\source\repos\Függőhid\Függőhid\bin\Debug\Függőhid.exe.config
+C:\Users\MSI\source\repos\Függőhid\Függőhid\bin\Debug\Függőhid.exe
+C:\Users\MSI\source\repos\Függőhid\Függőhid\bin\Debug\Függőhid.pdb
+C:\Users\MSI\source\repos\Függőhid\Függőhid\obj\Debug\Függőhid.csproj.AssemblyReference.cache
+C:\Users\MSI\source\repos\Függőhid\Függőhid\obj\Debug\Függőhid.Form1.resources
+C:\Users\MSI\source\repos\Függőhid\Függőhid\obj\Debug\Függőhid.Properties.Resources.resources
+C:\Users\MSI\source\repos\Függőhid\Függőhid\obj\Debug\Függőhid.csproj.GenerateResource.cache
+C:\Users\MSI\source\repos\Függőhid\Függőhid\obj\Debug\Függőhid.csproj.CoreCompileInputs.cache
+C:\Users\MSI\source\repos\Függőhid\Függőhid\obj\Debug\Függőhid.exe
+C:\Users\MSI\source\repos\Függőhid\Függőhid\obj\Debug\Függőhid.pdb
+C:\Users\MSI\source\repos\Függőhid\Függőhid\obj\Debug\Függőhid.exe.config
+C:\Users\MSI\source\repos\Függőhid\Függőhid\obj\Debug\Függőhid.kereses.resources
